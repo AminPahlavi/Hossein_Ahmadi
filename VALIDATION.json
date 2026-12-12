@@ -1,0 +1,33 @@
+{
+  "total": 1500,
+  "unique_texts": 1500,
+  "counts": {
+    "normal.direct": 400,
+    "normal.reply": 300,
+    "normal.quote": 300,
+    "premium.direct": 200,
+    "premium.reply": 150,
+    "premium.quote": 150
+  },
+  "reply_source_allocation": {
+    "normal": {
+      "L1": 180,
+      "L2": 120
+    },
+    "premium": {
+      "L1": 90,
+      "L2": 60
+    }
+  },
+  "image_count": 34,
+  "file_extensions": [
+    ".png"
+  ],
+  "normal_direct_reply_range": [
+    271,
+    280
+  ],
+  "normal_quote_max_weighted": 279,
+  "links_first": 20,
+  "links_second": 22
+}
